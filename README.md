@@ -30,16 +30,16 @@ A project for the Federal University Dutse Health Centre focused on digitizing h
 
 ### Published repositories
 
-| Repository | Status | Explore |
-| :--- | :--- | :--- |
-| **Tallynest** | Bookkeeping web app · active development | [View repository →](https://github.com/Kamaltijjani/tallynest) |
-| **IT & Cybersecurity Portfolio** | Buildless portfolio source | [View repository →](https://github.com/Kamaltijjani/it-cybersecurity-portfolio) |
-| **FarmBridge+** | Static marketplace prototype | [View repository →](https://github.com/Kamaltijjani/Farmbridge-plus) |
-| **GDP Dashboard** | Streamlit data dashboard | [View repository →](https://github.com/Kamaltijjani/gdp-dashboard) |
-| **FUD Portal** | Unofficial static UI prototype | [View repository →](https://github.com/Kamaltijjani/Myportal.fud.edu.ng) |
-| **Meyorkman Market** | Source incomplete; not runnable | [View recovery notes →](https://github.com/Kamaltijjani/meyorkman_market) |
+| Repository | Status | Source | Published demo |
+| :--- | :--- | :--- | :--- |
+| **Tallynest** | Bookkeeping web app · active development | [Repository →](https://github.com/Kamaltijjani/tallynest) | [Open app →](https://tallynest-business-books.honestbow64.chatgpt.site/) |
+| **IT & Cybersecurity Portfolio** | Buildless portfolio source | [Repository →](https://github.com/Kamaltijjani/it-cybersecurity-portfolio) | — |
+| **FarmBridge+** | Static marketplace prototype | [Repository →](https://github.com/Kamaltijjani/Farmbridge-plus) | [Open demo →](https://kamaltijjani.github.io/Farmbridge-plus/) |
+| **GDP Dashboard** | Streamlit data dashboard | [Repository →](https://github.com/Kamaltijjani/gdp-dashboard) | Not deployed |
+| **FUD Portal** | Unofficial static UI prototype | [Repository →](https://github.com/Kamaltijjani/Myportal.fud.edu.ng) | [Open demo →](https://kamaltijjani.github.io/Myportal.fud.edu.ng/) |
+| **Meyorkman Market** | Source incomplete; not runnable | [Recovery notes →](https://github.com/Kamaltijjani/meyorkman_market) | Not available |
 
-Project READMEs describe setup, demo scope, and known limitations. Tallynest's repository documents its current authentication-provider limitations. Meyorkman Market is listed for transparency, but its application source still needs to be restored before it can be tested or presented as working software.
+Published demo links were checked on 18 November 2026. Project READMEs describe setup, demo scope, and known limitations. Tallynest's repository documents its current authentication-provider limitations. Meyorkman Market is listed for transparency, but its application source still needs to be restored before it can be tested or presented as working software.
 
 ## Skills
 
