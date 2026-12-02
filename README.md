@@ -39,7 +39,7 @@ A project for the Federal University Dutse Health Centre focused on digitizing h
 | **FUD Portal** | Unofficial static UI prototype | [Repository →](https://github.com/Kamaltijjani/Myportal.fud.edu.ng) | [Open demo →](https://kamaltijjani.github.io/Myportal.fud.edu.ng/) |
 | **Meyorkman Market** | Source incomplete; not runnable | [Recovery notes →](https://github.com/Kamaltijjani/meyorkman_market) | Not available |
 
-Published demo links were checked on 18 November 2026. Project READMEs describe setup, demo scope, and known limitations. Tallynest's repository documents its current authentication-provider limitations. Meyorkman Market is listed for transparency, but its application source still needs to be restored before it can be tested or presented as working software.
+The project table reflects the current public repositories and the demo links documented by those repositories. Project READMEs describe setup, demo scope, and known limitations. Tallynest's repository documents its current authentication-provider limitations. Meyorkman Market is listed for transparency, but its application source still needs to be restored before it can be tested or presented as working software.
 
 ## Skills
 
